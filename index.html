@@ -3764,36 +3764,6 @@
         "ans": false,
         "key": "进项税 > 销项税 → 可向税务局退税/留抵（资产）",
         "exp": "<b>错误。<\/b>当可抵扣的进项税大于销项税时，表明企业垫付的税款多于代收的税款，企业有权向税务机关申请退税或留抵，形成的是<b>应收销售税（资产）<\/b>而非负债。"
-      },
-      {
-        "id": "ch06-q15-a",
-        "src": "CH06 Q15-A (0505)",
-        "en": "On this purchase, Liu paid $112 output tax.",
-        "cn": "在这笔采购中，Liu 支付了 $112 的销项税。",
-        "ans": false,
-        "key": "采购商品支付的税称为 Input tax，而非 Output tax",
-        "exp": "<b>错误。<\/b>税额计算虽然是 $560 × 20% = $112，但因为 Liu 是<b>采购商品<\/b>（Purchase），买方在采购时支付给供应商的销售税属于<b>进项税（Input tax）<\/b>，而不是销项税（Output tax）。",
-        "ctx": "Liu purchased goods for $560 net of sales tax, where the sales tax rate is 20%."
-      },
-      {
-        "id": "ch06-q15-b",
-        "src": "CH06 Q15-B (0505)",
-        "en": "On this purchase, Liu paid $112 input tax.",
-        "cn": "在这笔采购中，Liu 支付了 $112 的进项税。",
-        "ans": true,
-        "key": "采购净额 $560 × 20% = $112 进项税（Input tax）",
-        "exp": "<b>正确。<\/b>$560 为不含税净额，按 20% 税率计算，采购税额为 $560 × 20% = <b>$112<\/b>；且采购货物支付给供应商的税款称为<b>进项税（Input tax）<\/b>。",
-        "ctx": "Liu purchased goods for $560 net of sales tax, where the sales tax rate is 20%."
-      },
-      {
-        "id": "ch06-q15-c",
-        "src": "CH06 Q15-C (0505)",
-        "en": "On this purchase, Liu paid $93 direct tax.",
-        "cn": "在这笔采购中，Liu 支付了 $93 的直接税。",
-        "ans": false,
-        "key": "不含税价直接乘以 20% 得 $112，非除以 1.2；且销售税属间接税",
-        "exp": "<b>错误。<\/b>一错在把不含税价 $560 误当作含税价（$560 × 20/120 ≈ $93），实际税额应为 $560 × 20% = <b>$112<\/b>；二错在销售税属于流转环节征收的<b>间接税（Input tax）<\/b>，而非直接税。",
-        "ctx": "Liu purchased goods for $560 net of sales tax, where the sales tax rate is 20%."
       }
     ]
   },
@@ -3985,36 +3955,6 @@
         "ans": false,
         "key": "物价上涨时平均法估值低于 FIFO；物价下跌时平均法估值高于 FIFO",
         "exp": "<b>错误。<\/b>绝对化表述不成立。只有当物价持续上涨时，平均成本法的期末存货估值才低于 FIFO；若在<b>物价下跌<\/b>时期，FIFO 期末留存近期低价货，反而是平均成本法的存货估值<b>更高<\/b>。"
-      },
-      {
-        "id": "ch07-q11-a",
-        "src": "CH07 Q11-A (0825)",
-        "en": "If Mobi used the average cost method instead of FIFO, both inventory valuation and reported profit would increase.",
-        "cn": "如果 Mobi 改用平均成本法而非 FIFO，存货估值和报告利润都会增加。",
-        "ans": false,
-        "key": "单价上涨（$1,000→$1,020），由 FIFO 改用平均法会使估值与利润双降",
-        "exp": "<b>错误。<\/b>1 月单价 $1,000、3 月涨至 $1,020，呈上涨趋势。改用平均法后，加权平均单价为 $120,400 ÷ 120 ≈ $1,003.33：期末 90 件存货由 FIFO 的 $90,400 <b>降至<\/b> $90,300，销货成本由 $30,000 升至 $30,100，利润由 $3,000 <b>降至<\/b> $2,900，两者均减少而非增加。",
-        "ctx": "On 1 January Mobi purchased 100 units of goods for $100,000 ($1,000/unit). On 1 March 20 further units were bought for $20,400 ($1,020/unit). On 1 August 30 units were sold for $33,000."
-      },
-      {
-        "id": "ch07-q11-b",
-        "src": "CH07 Q11-B (0825)",
-        "en": "If Mobi used the average cost method instead of FIFO, inventory valuation would increase and reported profit would decrease.",
-        "cn": "如果 Mobi 改用平均成本法而非 FIFO，存货估值会增加，而报告利润会减少。",
-        "ans": false,
-        "key": "存货估值与报告利润同向变动：双增或双减",
-        "exp": "<b>错误。<\/b>在收入与期初、采购均不变时，期末存货估值与报告利润必然<b>同向变化<\/b>（期末存货低 → 销货成本高 → 利润低）。本题物价上涨，改用平均法使期末存货从 $90,400 降至 $90,300（减少），利润也随之减少。",
-        "ctx": "On 1 January Mobi purchased 100 units of goods for $100,000 ($1,000/unit). On 1 March 20 further units were bought for $20,400 ($1,020/unit). On 1 August 30 units were sold for $33,000."
-      },
-      {
-        "id": "ch07-q11-d",
-        "src": "CH07 Q11-D (0825)",
-        "en": "If Mobi used the average cost method instead of FIFO, both inventory valuation and reported profit would decrease.",
-        "cn": "如果 Mobi 改用平均成本法而非 FIFO，存货估值和报告利润都会减少。",
-        "ans": true,
-        "key": "物价上涨时：平均法相比 FIFO 存货估值更低、利润更低",
-        "exp": "<b>正确。<\/b>采购单价由 $1,000 升至 $1,020。FIFO 下销货成本 = 30 × $1,000 = $30,000，期末存货 = $90,400，利润 = $3,000；改用平均法后均价为 $120,400 / 120 = $1,003.33，销货成本 = $30,100，期末存货降至 <b>$90,300<\/b>，利润降至 <b>$2,900<\/b>，两者均减少。",
-        "ctx": "On 1 January Mobi purchased 100 units of goods for $100,000 ($1,000/unit). On 1 March 20 further units were bought for $20,400 ($1,020/unit). On 1 August 30 units were sold for $33,000."
       },
       {
         "id": "ch07-q16-a",
@@ -4387,36 +4327,6 @@
         "key": "寿命、残值与折旧方法均可按消耗模式变化而变更",
         "exp": "只要资产预期经济利益的消耗模式发生重大改变，<b>折旧方法<\/b>与预计使用寿命、残值一样，都是<b>允许变更<\/b>的会计估计（均采用未来适用法处理）。",
         "ctx": "On 30 June 20X5 Pierre reviewed the depreciation method, useful life and residual value of his assets. One asset was being depreciated on a diminishing balance basis, but Pierre felt a straight-line basis would be more appropriate."
-      },
-      {
-        "id": "ch08-q28-b",
-        "src": "CH08 Q28-B (0929)",
-        "en": "Kin will charge $1,000 depreciation for the year ended 31 December 20X8.",
-        "cn": "Kin 将在截至 20X8 年 12 月 31 日止的年度计提 $1,000 折旧。",
-        "ans": true,
-        "key": "残值调减用未来适用法：(变更日账面$3,400 - 新残值$400) ÷ 剩3年 = $1,000",
-        "exp": "原年折旧额 = ($5,000 - $1,000) ÷ 5 = $800。截至 20X8 年 1 月 1 日已使用 2 年，累计折旧 $1,600，账面价值 = $5,000 - $1,600 = <b>$3,400<\/b>。残值调低至 $400 属于会计估计变更，按<b>未来适用法<\/b>在剩余 3 年内分摊：20X8 年折旧 = ($3,400 - $400) ÷ 3 = <b>$1,000<\/b>。",
-        "ctx": "Kin purchased an asset for $5,000 on 1 January 20X6, with an estimated residual value of $1,000 and a useful economic life of 5 years (straight-line). On 1 January 20X8, Kin revised the residual value downward to $400. It is now 31 December 20X8."
-      },
-      {
-        "id": "ch08-q28-c",
-        "src": "CH08 Q28-C (0929)",
-        "en": "Kin will need to restate previous years' depreciation following the revision of residual value.",
-        "cn": "修改残值后，Kin 将需要重述以前年度的折旧。",
-        "ans": false,
-        "key": "残值变更是会计估计变更，不追溯重述以前年度折旧",
-        "exp": "残值的重新估计属于<b>会计估计变更(Change in accounting estimate)<\/b>，应采用<b>未来适用法(Prospective application)<\/b>，仅调整变更当期及未来期间的折旧费用，<b>无需重述<\/b>以前年度（20X6 和 20X7 年）已经确认的折旧。",
-        "ctx": "Kin purchased an asset for $5,000 on 1 January 20X6, with an estimated residual value of $1,000 and a useful economic life of 5 years (straight-line). On 1 January 20X8, Kin revised the residual value downward to $400. It is now 31 December 20X8."
-      },
-      {
-        "id": "ch08-q28-d",
-        "src": "CH08 Q28-D (0929)",
-        "en": "Kin will charge less depreciation per year during the remainder of the asset's life.",
-        "cn": "Kin 将在该资产剩余使用寿命内每年计提更少的折旧。",
-        "ans": false,
-        "key": "残值调低意味总耗费成本变大，每年折旧反而增加（从$800升至$1,000）",
-        "exp": "残值从 $1,000 下调至 $400，意味着资产在使用寿命结束后能收回的残值变少，需要通过折旧摊销的总净成本变多。剩余 3 年每年折旧将从原来的 $800 <b>上升至 $1,000<\/b>，而不是减少。",
-        "ctx": "Kin purchased an asset for $5,000 on 1 January 20X6, with an estimated residual value of $1,000 and a useful economic life of 5 years (straight-line). On 1 January 20X8, Kin revised the residual value downward to $400. It is now 31 December 20X8."
       },
       {
         "id": "ch08-q38-a",
@@ -4879,26 +4789,6 @@
         "key": "开发团队专用房间的能源费用可直接归属于项目，允许资本化",
         "exp": "专属于项目开发团队工作房间的<b>能源消耗费用(Energy costs)<\/b>属于使开发项目达到预定状态所直接消耗的必要间接成本，属于可直接归属支出，可以资本化为无形资产成本。",
         "ctx": "LMK Co has a development project that meets all IAS 38 criteria for capitalisation as an intangible non-current asset."
-      },
-      {
-        "id": "ch09-q11-1",
-        "src": "CH09 Q11-1 (1002)",
-        "en": "For the year ended 31 December 20X6, the amortisation expense in the statement of profit or loss is $1,200.",
-        "cn": "截至 20X6 年 12 月 31 日止年度，损益表中的摊销费用为 $1,200。",
-        "ans": true,
-        "key": "20X6年为完整年度，全年摊销费用 = $6,000 ÷ 5 = $1,200",
-        "exp": "软件许可证总成本 $6,000、寿命 5 年，年标准摊销额为 $6,000 ÷ 5 = <b>$1,200/年<\/b>。20X5 年下半年仅使用 6 个月（摊销 $600），但 <b>20X6 年<\/b>全年完整使用了 12 个月，因此 20X6 年损益表中的摊销费用为整年金额 <b>$1,200<\/b>。",
-        "ctx": "Luigi purchased a software licence for $6,000 on 1 July 20X5 for use on 20 computers over five years, with amortisation charged on a pro-rata basis in the year of purchase and year of sale. Luigi's year end is 31 December."
-      },
-      {
-        "id": "ch09-q11-2",
-        "src": "CH09 Q11-2 (1002)",
-        "en": "At 31 December 20X6, the carrying amount of the software licence in the statement of financial position is $3,600.",
-        "cn": "在 20X6 年 12 月 31 日，财务状况表中该软件许可证的账面价值为 $3,600。",
-        "ans": false,
-        "key": "购买当年按时间比例仅摊销6个月($600)，至20X6年末累计摊销18个月($1,800)，账面价值为$4,200",
-        "exp": "年摊销额为 $1,200。由于购买当年（20X5 年 7 月 1 日购入）按时间比例仅使用 6 个月，20X5 年摊销 <b>$600<\/b>，20X6 年摊销 <b>$1,200<\/b>，截至 20X6 年 12 月 31 日累计摊销合计 $1,800。因此财务状况表账面价值应为 $6,000 - $1,800 = <b>$4,200<\/b>（$3,600 错把 20X5 年也按整年计提了）。",
-        "ctx": "Luigi purchased a software licence for $6,000 on 1 July 20X5 for use on 20 computers over five years, with amortisation charged on a pro-rata basis in the year of purchase and year of sale. Luigi's year end is 31 December."
       }
     ]
   },
@@ -5193,36 +5083,6 @@
         "key": "核销坏账减少利润和资产，且不影响负债",
         "exp": "<b>错误。<\/b>核销坏账确认坏账费用并冲减应收账款，会导致<b>利润减少<\/b>、<b>资产减少<\/b>；且该交易不涉及应付或借款等债务清偿，<b>负债不会发生变化<\/b>。",
         "ctx": "Ravi has a customer owing $2,500 that has been outstanding for six months, and the customer is in financial difficulty. Ravi has made no previous allowance for irrecoverable debts against this balance."
-      },
-      {
-        "id": "ch11-q11-1",
-        "src": "CH11 Q11-1 (0618)",
-        "en": "The balance on Kimi's trade receivables account in the general ledger after writing off the irrecoverable debt is $96,000.",
-        "cn": "核销该笔坏账后，Kimi 总账中应收账款账户的余额为 $96,000。",
-        "ans": true,
-        "key": "总账应收余额 = 核销前余额 − 确认核销坏账（备抵另记独立账户）",
-        "exp": "<b>正确。<\/b>确认无法收回的 $4,000 坏账必须直接从总账中核销（<b>DR Irrecoverable debt expense $4,000 / CR Trade receivables $4,000<\/b>），因此总账应收账款账户余额为 <b>$100,000 − $4,000 = $96,000<\/b>。随后计提的 4% 坏账备抵记入独立的备抵账户，不直接冲减应收总账。",
-        "ctx": "At the reporting period end, Kimi has a trade receivables balance of $100,000 before accounting for $4,000 of irrecoverable trade receivables. An allowance for irrecoverable debts equal to 4% of remaining trade receivables is required."
-      },
-      {
-        "id": "ch11-q11-2",
-        "src": "CH11 Q11-2 (0618)",
-        "en": "The trade receivables balance presented under current assets in Kimi's Statement of Financial Position is $92,160.",
-        "cn": "在 Kimi 的财务状况表流动资产项下呈报的应收账款余额为 $92,160。",
-        "ans": true,
-        "key": "先核销坏账再按剩余余额乘备抵率：($100,000 − $4,000) × (1 − 4%) = $92,160",
-        "exp": "<b>正确。<\/b>先核销坏账得到剩余应收账款 <b>$100,000 − $4,000 = $96,000<\/b>；再按剩余余额计提 4% 坏账备抵，备抵额为 <b>$96,000 × 4% = $3,840<\/b>。财务状况表流动资产项下按扣除备抵后的净额列报：<b>$96,000 − $3,840 = $92,160<\/b>。",
-        "ctx": "At the reporting period end, Kimi has a trade receivables balance of $100,000 before accounting for $4,000 of irrecoverable trade receivables. An allowance for irrecoverable debts equal to 4% of remaining trade receivables is required."
-      },
-      {
-        "id": "ch11-q11-3",
-        "src": "CH11 Q11-3 (0618)",
-        "en": "The allowance for irrecoverable debts will be presented as a current liability in Kimi's Statement of Financial Position.",
-        "cn": "坏账备抵将在 Kimi 的财务状况表中作为流动负债列报。",
-        "ans": false,
-        "key": "坏账备抵是资产抵减科目（Contra-asset），非流动负债",
-        "exp": "<b>错误。<\/b>坏账备抵（Allowance for irrecoverable debts）属于应收账款的<b>资产抵减项目（Contra-asset account）<\/b>，在财务状况表中直接从流动资产项下的应收账款总额中扣除，以反映预期可收回净额；它并不是企业对外清偿的义务，绝不能列作流动负债。",
-        "ctx": "At the reporting period end, Kimi has a trade receivables balance of $100,000 before accounting for $4,000 of irrecoverable trade receivables. An allowance for irrecoverable debts equal to 4% of remaining trade receivables is required."
       }
     ]
   },
@@ -5329,46 +5189,6 @@
         "ans": false,
         "key": "按偏斜方向调整最可能结果属于“单项义务”的补充计量规则",
         "exp": "<b>错误。<\/b>“当其他可能结果普遍偏高或偏低时，在单个最可能结果基础上向上或向下调整”是 IAS 37 针对<b>单项义务（Single obligation）<\/b>的计量规则；而涉及<b>大量项目<\/b>时应直接采用概率加权期望值法。"
-      },
-      {
-        "id": "ch12-q4-a",
-        "src": "CH12 Q4-A (0714)",
-        "en": "In Inspire's statement of financial position at 31 December 20X6, the best estimate of the lawsuit provision to be recognised under IAS 37 is $Nil.",
-        "cn": "在 Inspire 于 20X6 年 12 月 31 日的财务状况表中，根据 IAS 37 应确认的诉讼预计负债最佳估计为 $0。",
-        "ans": false,
-        "key": "败诉赔付概率达 70%（> 50% 属很可能），必须确认预计负债",
-        "exp": "<b>错误。<\/b>法院驳回起诉的概率仅为 30%，意味着 Inspire 败诉并赔付的概率高达 <b>70%<\/b>（大于 50%，满足“很可能 Probable”条件），且现时义务和金额估计均已具备，因此必须在 20X6 年末确认预计负债，不能计为 $Nil。",
-        "ctx": "Inspire is the defendant in a patent infringement lawsuit. Inspire's lawyers believe there is a 30% chance the case will be dismissed with no pay-out. If the court rules for the claimant, there is a 20% chance damages will be $200,000 and an 80% chance damages will be $100,000. The court is expected to rule in 20X7 and no out-of-court settlement is expected."
-      },
-      {
-        "id": "ch12-q4-b",
-        "src": "CH12 Q4-B (0714)",
-        "en": "In Inspire's statement of financial position at 31 December 20X6, the best estimate of the lawsuit provision to be recognised under IAS 37 is $100,000.",
-        "cn": "在 Inspire 于 20X6 年 12 月 31 日的财务状况表中，根据 IAS 37 应确认的诉讼预计负债最佳估计为 $100,000。",
-        "ans": true,
-        "key": "单项重大诉讼取最可能结果（败诉后 80% 概率赔付 $100,000）",
-        "exp": "<b>正确。<\/b>原告胜诉概率为 70%（很可能流出，须确认预计负债）。面对<b>单项义务（Single obligation）<\/b>时，IAS 37 规定以单个最可能的结果作为最佳估计基础；在认定赔付的前提下，赔偿 $100,000 的概率高达 80%（且近期类似案例均判赔该金额），因此最佳估计为 <b>$100,000<\/b>。",
-        "ctx": "Inspire is the defendant in a patent infringement lawsuit. Inspire's lawyers believe there is a 30% chance the case will be dismissed with no pay-out. If the court rules for the claimant, there is a 20% chance damages will be $200,000 and an 80% chance damages will be $100,000. The court is expected to rule in 20X7 and no out-of-court settlement is expected."
-      },
-      {
-        "id": "ch12-q4-c",
-        "src": "CH12 Q4-C (0714)",
-        "en": "In Inspire's statement of financial position at 31 December 20X6, the best estimate of the lawsuit provision to be recognised under IAS 37 is $120,000.",
-        "cn": "在 Inspire 于 20X6 年 12 月 31 日的财务状况表中，根据 IAS 37 应确认的诉讼预计负债最佳估计为 $120,000。",
-        "ans": false,
-        "key": "单项诉讼不能套用大样本加权期望值（20%×200k + 80%×100k = 120k）",
-        "exp": "<b>错误。<\/b>$120,000 是将败诉后的两个可能金额按条件概率加权算出的结果（<b>$200,000 × 20% + $100,000 × 80% = $120,000<\/b>）。但概率加权期望值法仅适用于“大量类似项目”，单项诉讼案件应采用<b>单个最可能的结果（$100,000）<\/b>，而非加权平均值。",
-        "ctx": "Inspire is the defendant in a patent infringement lawsuit. Inspire's lawyers believe there is a 30% chance the case will be dismissed with no pay-out. If the court rules for the claimant, there is a 20% chance damages will be $200,000 and an 80% chance damages will be $100,000. The court is expected to rule in 20X7 and no out-of-court settlement is expected."
-      },
-      {
-        "id": "ch12-q4-d",
-        "src": "CH12 Q4-D (0714)",
-        "en": "In Inspire's statement of financial position at 31 December 20X6, the best estimate of the lawsuit provision to be recognised under IAS 37 is $200,000.",
-        "cn": "在 Inspire 于 20X6 年 12 月 31 日的财务状况表中，根据 IAS 37 应确认的诉讼预计负债最佳估计为 $200,000。",
-        "ans": false,
-        "key": "原告索赔最高额 $200,000 仅 20% 概率出现，并非最佳估计",
-        "exp": "<b>错误。<\/b>$200,000 只是原告起诉索赔的金额，在败诉情况下法院判赔 $200,000 的概率仅有 20%，而判赔 $100,000 的概率为 80%。按单项义务“最可能结果”原则，不应按小概率的最高索赔额 $200,000 计提。",
-        "ctx": "Inspire is the defendant in a patent infringement lawsuit. Inspire's lawyers believe there is a 30% chance the case will be dismissed with no pay-out. If the court rules for the claimant, there is a 20% chance damages will be $200,000 and an 80% chance damages will be $100,000. The court is expected to rule in 20X7 and no out-of-court settlement is expected."
       },
       {
         "id": "ch12-q9-a",
@@ -5851,46 +5671,6 @@
         "ans": true,
         "key": "合伙人是企业所有者而非雇员，合伙人薪金属于利润分配而非费用",
         "exp": "<b>正确。<\/b>在合伙企业会计中，合伙人是企业的所有者而非外部受雇员工；因此合伙人领用的薪酬（Partners' salaries）不计入损益表经营费用，而是作为合伙企业内部利润分配（Appropriation of partnership profit）的第一步。"
-      },
-      {
-        "id": "ch13-q25-a",
-        "src": "CH13 Q25-A (1320)",
-        "en": "Yellow Co has paid an interim dividend of $0.05 per share.",
-        "cn": "Yellow 公司支付了每股 $0.05 的中期股息。",
-        "ans": false,
-        "key": "Dividend 账户 Cr Bank $5,000 → 对应 DR Bank / CR Dividend，是“收到”股息而非支付",
-        "exp": "<b>错误。<\/b>分类账摘录显示股息（Dividend）账户的<b>贷方（CR）<\/b>记入了 Bank $5,000，说明完整分录是 <b>DR Bank $5,000 / CR Dividend $5,000<\/b>。银行存款在借方代表现金流入、股息在贷方代表投资收益，这证明 Yellow 公司是<b>收到了<\/b>股息，而不是向自身股东支付股息。",
-        "ctx": "On 31 March 20X6, Yellow Co has issued share capital of $50,000 ($0.25 ordinary shares) and holds an investment of 50,000 $0.50 shares in Blue Co. An extract from Yellow Co's Dividend ledger account shows a single credit entry on 30 September 20X6: 'Bank $5,000', with no debit entries."
-      },
-      {
-        "id": "ch13-q25-b",
-        "src": "CH13 Q25-B (1320)",
-        "en": "Yellow Co has received a 20% interim dividend.",
-        "cn": "Yellow 公司收到了 20% 的中期股息。",
-        "ans": true,
-        "key": "CR Dividend=收到股息；股息率 = $5,000 ÷ (50,000×$0.50) = 20%",
-        "exp": "<b>正确。<\/b>Dividend 账户贷方记录 Bank $5,000，对应分录 <b>DR Bank $5,000 / CR Dividend $5,000<\/b>，表明 Yellow 公司从其投资的 Blue 公司<b>收到了<\/b> $5,000 股息。持股面值总额 = <b>50,000 股 × $0.50 = $25,000<\/b>，股息率按所持股份面值计算：<b>$5,000 ÷ $25,000 = 20%<\/b>。",
-        "ctx": "On 31 March 20X6, Yellow Co has issued share capital of $50,000 ($0.25 ordinary shares) and holds an investment of 50,000 $0.50 shares in Blue Co. An extract from Yellow Co's Dividend ledger account shows a single credit entry on 30 September 20X6: 'Bank $5,000', with no debit entries."
-      },
-      {
-        "id": "ch13-q25-c",
-        "src": "CH13 Q25-C (1320)",
-        "en": "Yellow Co has received a 10% interim dividend.",
-        "cn": "Yellow 公司收到了 10% 的中期股息。",
-        "ans": false,
-        "key": "收到股息的基数是所持 Blue Co 股份面值 $25,000，非 Yellow 自身股本 $50,000",
-        "exp": "<b>错误。<\/b>方向判断“收到”正确，但分母用错了。计算收到的股息率应以持有 Blue 公司投资股份的面值 <b>$25,000<\/b>（50,000 × $0.50）作为基数，得出 <b>$5,000 ÷ $25,000 = 20%<\/b>；10% 是误用 Yellow 公司自身股本 $50,000 作分母的干扰项。",
-        "ctx": "On 31 March 20X6, Yellow Co has issued share capital of $50,000 ($0.25 ordinary shares) and holds an investment of 50,000 $0.50 shares in Blue Co. An extract from Yellow Co's Dividend ledger account shows a single credit entry on 30 September 20X6: 'Bank $5,000', with no debit entries."
-      },
-      {
-        "id": "ch13-q25-d",
-        "src": "CH13 Q25-D (1320)",
-        "en": "Yellow Co has paid a 10% interim dividend.",
-        "cn": "Yellow 公司支付了 10% 的中期股息。",
-        "ans": false,
-        "key": "分录借 Bank 贷 Dividend 表示收息而非付息；且 10% 误用自身股本作分母",
-        "exp": "<b>错误。<\/b>该项既错判了资金方向（Dividend 账户贷方为 Bank 说明是收到现金分红，若公司自己派息则会是 DR Dividend paid / CR Bank），又错用了自身股本 $50,000 作为分母计算出 10%。",
-        "ctx": "On 31 March 20X6, Yellow Co has issued share capital of $50,000 ($0.25 ordinary shares) and holds an investment of 50,000 $0.50 shares in Blue Co. An extract from Yellow Co's Dividend ledger account shows a single credit entry on 30 September 20X6: 'Bank $5,000', with no debit entries."
       },
       {
         "id": "ch13-q26-1",
@@ -7260,26 +7040,6 @@
         "exp": "IFRS 15 的五步法依次为：①识别合同；②识别履约义务；③确定交易价格；④分摊交易价格；⑤<b>在履行履约义务时确认收入<\/b>。评估控制权是否转移只是<b>执行第五步时的判断依据<\/b>，本身并不是五步法模型的独立步骤。"
       },
       {
-        "id": "ch17-q14-1",
-        "src": "CH17 Q14-① (1519)",
-        "en": "The income tax expense in Papyrus Co's statement of profit or loss for the year ended 31 December 20X9 should be $19,000.",
-        "cn": "Papyrus Co 截至 20X9 年 12 月 31 日止年度损益表中的所得税费用应为 $19,000。",
-        "ans": true,
-        "key": "所得税费用 = 本年预估 + 上年少计提",
-        "exp": "20X8 年预估税负 $15,000 但实际结算支付 $16,000，产生<b>少计提(Under-provision) $1,000<\/b>，需在本期损益表补记。因此 20X9 年所得税费用 = 本年预估 $18,000 + 上年少计提 $1,000 = <b>$19,000<\/b>。",
-        "ctx": "Papyrus estimated its 20X9 current tax charge at $18,000. In July 20X9, it settled the 20X8 tax liability for $16,000, which had originally been estimated at $15,000."
-      },
-      {
-        "id": "ch17-q14-2",
-        "src": "CH17 Q14-② (1519)",
-        "en": "The current tax liability in Papyrus Co's statement of financial position as at 31 December 20X9 should be $19,000.",
-        "cn": "Papyrus Co 于 20X9 年 12 月 31 日财务状况表中的当期所得税负债应为 $19,000。",
-        "ans": false,
-        "key": "期末所得税负债仅列示本年未缴预估额",
-        "exp": "20X8 年的税款已在 20X9 年 7 月全额缴清，上年少计提的 $1,000 已随付款结清而不再欠税。因此截至 20X9 年末尚未缴纳的<b>当期所得税负债(Current tax liability)<\/b>仅等于 20X9 年当期预估额 <b>$18,000<\/b>，而非 $19,000。",
-        "ctx": "Papyrus estimated its 20X9 current tax charge at $18,000. In July 20X9, it settled the 20X8 tax liability for $16,000, which had originally been estimated at $15,000."
-      },
-      {
         "id": "ch17-q16-a",
         "src": "CH17 Q16-A (1508)",
         "en": "Marketing expenses are included within selling expenses in the statement of profit or loss.",
@@ -8203,116 +7963,6 @@
         "exp": "<b>已付利息(Interest paid)<\/b>是企业实际向债权人支付的<b>现金流出<\/b>，不属于无现金流出的账面调整，因此不是“非现金调整项”。"
       },
       {
-        "id": "ch19-q16-a",
-        "src": "CH19 Q16-A (1620)",
-        "en": "In Jurric's statement of cash flows for the year to 30 April 20X7, both the change in inventory and the change in trade payables should be reflected as cash inflows.",
-        "cn": "在 Jurric 截至 20X7 年 4 月 30 日止年度的现金流量表中，存货变动和应付账款变动均应反映为现金流入。",
-        "ans": false,
-        "key": "存货增加与应付减少均导致现金流出",
-        "exp": "存货从 $164,843 增至 $193,885（增加了 $29,042），多囤积存货占用了现金；应付账款从 $87,996 降至 $62,887（减少了 $25,109），表明还清了更多欠款。两项变动均造成<b>现金流出(Outflow)<\/b>，而非流入。",
-        "ctx": "Jurric's statement of financial position balances (30 April 20X6 -> 20X7): Inventory $164,843 -> $193,885; Trade payables $87,996 -> $62,887."
-      },
-      {
-        "id": "ch19-q16-b",
-        "src": "CH19 Q16-B (1620)",
-        "en": "In Jurric's statement of cash flows for the year to 30 April 20X7, both the change in inventory and the change in trade payables should be reflected as cash outflows.",
-        "cn": "在 Jurric 截至 20X7 年 4 月 30 日止年度的现金流量表中，存货变动和应付账款变动均应反映为现金流出。",
-        "ans": true,
-        "key": "存货增加 + 应付减少 = 双重现金流出",
-        "exp": "存货增加 $29,042 意味着更多资金沉淀在库存中（<b>现金流出<\/b>）；应付账款减少 $25,109 意味着向供应商支付了更多现金偿还欠款（<b>现金流出<\/b>）。因此在间接法中两者均作为减项（Outflow）。",
-        "ctx": "Jurric's statement of financial position balances (30 April 20X6 -> 20X7): Inventory $164,843 -> $193,885; Trade payables $87,996 -> $62,887."
-      },
-      {
-        "id": "ch19-q16-c",
-        "src": "CH19 Q16-C (1620)",
-        "en": "In Jurric's statement of cash flows for the year to 30 April 20X7, the change in inventory should be reflected as a cash inflow and the change in trade payables as a cash outflow.",
-        "cn": "在 Jurric 截至 20X7 年 4 月 30 日止年度的现金流量表中，存货变动应反映为现金流入，应付账款变动应反映为现金流出。",
-        "ans": false,
-        "key": "存货增加占用现金属于流出而非流入",
-        "exp": "虽然应付账款减少 $25,109 确实属于现金流出，但<b>存货增加了 $29,042<\/b> 表明企业花钱购入并囤积了更多存货，在间接法下应作为<b>现金流出<\/b>扣减，而非现金流入。",
-        "ctx": "Jurric's statement of financial position balances (30 April 20X6 -> 20X7): Inventory $164,843 -> $193,885; Trade payables $87,996 -> $62,887."
-      },
-      {
-        "id": "ch19-q16-d",
-        "src": "CH19 Q16-D (1620)",
-        "en": "In Jurric's statement of cash flows for the year to 30 April 20X7, the change in inventory should be reflected as a cash outflow and the change in trade payables as a cash inflow.",
-        "cn": "在 Jurric 截至 20X7 年 4 月 30 日止年度的现金流量表中，存货变动应反映为现金流出，应付账款变动应反映为现金流入。",
-        "ans": false,
-        "key": "应付账款减少意味着还债现金流出",
-        "exp": "虽然存货增加属于现金流出，但<b>应付账款从 $87,996 降至 $62,887<\/b> 意味着偿还了供应商欠款，属于<b>现金流出(Outflow)<\/b>而非现金流入。",
-        "ctx": "Jurric's statement of financial position balances (30 April 20X6 -> 20X7): Inventory $164,843 -> $193,885; Trade payables $87,996 -> $62,887."
-      },
-      {
-        "id": "ch19-q17-a",
-        "src": "CH19 Q17-A (1625)",
-        "en": "Ross treated depreciation of $245,000 incorrectly in the draft operating activities section.",
-        "cn": "Ross 在经营活动现金流草稿中对 $245,000 折旧的处理是错误的。",
-        "ans": false,
-        "key": "折旧在间接法中加回完全正确",
-        "exp": "<b>折旧(Depreciation) $245,000<\/b>属于非现金费用，计算经营利润时已将其扣除；Ross 在间接法中将其<b>正数加回 (+245)<\/b>，处理完全正确。",
-        "ctx": "Ross's draft operating activities section ($'000): Operating profit 1,260; Depreciation +245; Loss on sale of non-current assets (130); Increase in inventory (145); Decrease in trade receivables +240; Increase in trade payables (230)."
-      },
-      {
-        "id": "ch19-q17-b",
-        "src": "CH19 Q17-B (1625)",
-        "en": "Ross treated the $130,000 loss on sale of non-current assets incorrectly in the draft operating activities section.",
-        "cn": "Ross 在经营活动现金流草稿中对 $130,000 出售非流动资产损失的处理是错误的。",
-        "ans": true,
-        "key": "处置非流动资产损失应加回而非扣除",
-        "exp": "<b>出售非流动资产损失(Loss on sale)<\/b>属于非现金且非经营活动项目（实际处置现金收入列入投资活动），已在计算经营利润时扣除，因此间接法下应<b>正数加回 (+130)<\/b>；Ross 错误地将其列为负数扣除 (130)。",
-        "ctx": "Ross's draft operating activities section ($'000): Operating profit 1,260; Depreciation +245; Loss on sale of non-current assets (130); Increase in inventory (145); Decrease in trade receivables +240; Increase in trade payables (230)."
-      },
-      {
-        "id": "ch19-q17-c",
-        "src": "CH19 Q17-C (1625)",
-        "en": "Ross treated the $145,000 increase in inventory incorrectly in the draft operating activities section.",
-        "cn": "Ross 在经营活动现金流草稿中对 $145,000 存货增加的处理是错误的。",
-        "ans": false,
-        "key": "存货增加在间接法中扣减完全正确",
-        "exp": "<b>存货增加(Increase in inventory) $145,000<\/b>意味着企业多占用了现金用于备货，Ross 在间接法中将其<b>负数扣除 (145)<\/b>，处理完全正确。",
-        "ctx": "Ross's draft operating activities section ($'000): Operating profit 1,260; Depreciation +245; Loss on sale of non-current assets (130); Increase in inventory (145); Decrease in trade receivables +240; Increase in trade payables (230)."
-      },
-      {
-        "id": "ch19-q17-d",
-        "src": "CH19 Q17-D (1625)",
-        "en": "Ross treated the $240,000 decrease in trade receivables incorrectly in the draft operating activities section.",
-        "cn": "Ross 在经营活动现金流草稿中对 $240,000 应收账款减少的处理是错误的。",
-        "ans": false,
-        "key": "应收账款减少在间接法中加回完全正确",
-        "exp": "<b>应收账款减少(Decrease in trade receivables) $240,000<\/b>意味着收回了客户欠款、释放了现金，Ross 在间接法中将其<b>正数加上 (+240)<\/b>，处理完全正确。",
-        "ctx": "Ross's draft operating activities section ($'000): Operating profit 1,260; Depreciation +245; Loss on sale of non-current assets (130); Increase in inventory (145); Decrease in trade receivables +240; Increase in trade payables (230)."
-      },
-      {
-        "id": "ch19-q17-e",
-        "src": "CH19 Q17-E (1625)",
-        "en": "Ross treated the $230,000 increase in trade payables incorrectly in the draft operating activities section.",
-        "cn": "Ross 在经营活动现金流草稿中对 $230,000 应付账款增加的处理是错误的。",
-        "ans": true,
-        "key": "应付账款增加应加回而非扣除",
-        "exp": "<b>应付账款增加(Increase in trade payables)<\/b>意味着企业少付了现金、占用了供应商信用资金，在间接法下应<b>正数加回 (+230)<\/b>；Ross 错误地将其列为负数扣除 (230)。",
-        "ctx": "Ross's draft operating activities section ($'000): Operating profit 1,260; Depreciation +245; Loss on sale of non-current assets (130); Increase in inventory (145); Decrease in trade receivables +240; Increase in trade payables (230)."
-      },
-      {
-        "id": "ch19-q18-a",
-        "src": "CH19 Q18-A (1611)",
-        "en": "Under the indirect method, Blue Co's operating cash flows reflect a $6,000 cash increase from inventory, a $2,000 cash decrease from trade receivables, and a $1,000 cash decrease from trade payables.",
-        "cn": "在间接法下，Blue Co 的经营活动现金流量反映存货使现金增加 $6,000、应收账款使现金减少 $2,000、应付账款使现金减少 $1,000。",
-        "ans": false,
-        "key": "存货增加为现金减少，应收减少为现金增加",
-        "exp": "存货从 $18,000 增至 $24,000（增加 $6,000）应导致<b>现金减少 $6,000<\/b>；应收账款从 $14,000 降至 $12,000（减少 $2,000）应导致<b>现金增加 $2,000<\/b>；两项的现金流向均写反了。",
-        "ctx": "Working capital balances (20X6 -> 20X7): Inventory $18,000 -> $24,000; Trade receivables $14,000 -> $12,000; Trade payables $9,000 -> $8,000."
-      },
-      {
-        "id": "ch19-q18-b",
-        "src": "CH19 Q18-B (1611)",
-        "en": "Under the indirect method, Blue Co's operating cash flows reflect a $6,000 cash decrease from inventory, a $2,000 cash increase from trade receivables, and a $1,000 cash decrease from trade payables.",
-        "cn": "在间接法下，Blue Co 的经营活动现金流量反映存货使现金减少 $6,000、应收账款使现金增加 $2,000、应付账款使现金减少 $1,000。",
-        "ans": true,
-        "key": "存货增(-6k)、应收减(+2k)、应付减(-1k)",
-        "exp": "逐项核对：①<b>存货增加 $6,000<\/b> 占用资金，现金减少 $6,000；②<b>应收账款减少 $2,000<\/b> 收回欠款，现金增加 $2,000；③<b>应付账款减少 $1,000<\/b> 偿还欠款，现金减少 $1,000。方向全部准确。",
-        "ctx": "Working capital balances (20X6 -> 20X7): Inventory $18,000 -> $24,000; Trade receivables $14,000 -> $12,000; Trade payables $9,000 -> $8,000."
-      },
-      {
         "id": "ch19-q21-a",
         "src": "CH19 Q21-A (1610)",
         "en": "Purchase of non-current assets is included in the cash flows from investing activities section of the statement of cash flows.",
@@ -8543,46 +8193,6 @@
         "ctx": "Sameer's shoe retail business has a 31 December 20X2 year-end, with financial statements to be signed for issue by 28 February 20X3. The following material events came to light in early January 20X3, and the business remains a going concern."
       },
       {
-        "id": "ch20-q6-a",
-        "src": "CH20 Q6-A (0711)",
-        "en": "For the repair costs in Tingle's financial statements for the year to 30 April 20X7, only a disclosure note is required.",
-        "cn": "对于 Tingle 截至 20X7 年 4 月 30 日止年度财务报表中的修复费用，只需作附注披露。",
-        "ans": false,
-        "key": "火灾发生在年结日前且期后确认赔付减少属调整事项",
-        "exp": "火灾发生在年结日之前(3 月 6 日)，5 月份保险公司的理赔确认信为 4 月 30 日可收回金额提供了进一步证据，属于<b>调整事项<\/b>，必须直接调整主表数字而非仅作附注披露。",
-        "ctx": "On 6 March 20X7, a factory fire cost Tingle $125,000 in repairs, initially reported as a receivable in draft accounts for the year to 30 April 20X7. In May 20X7, the insurer advised that only $12,500 would be reimbursed due to policy non-compliance."
-      },
-      {
-        "id": "ch20-q6-b",
-        "src": "CH20 Q6-B (0711)",
-        "en": "For the repair costs in Tingle's financial statements for the year to 30 April 20X7, only an expense of $112,500 should be recognised.",
-        "cn": "对于 Tingle 截至 20X7 年 4 月 30 日止年度财务报表中的修复费用，只需确认 $112,500 的费用。",
-        "ans": false,
-        "key": "除净费用 $112,500 外还应保留应收赔款 $12,500",
-        "exp": "保险公司已确认赔付 $12,500，这部分仍应作为<b>应收款 $12,500<\/b> 保留在资产负债表中，仅将无法获赔的 $112,500 ($125,000 - $12,500) 确认为费用。",
-        "ctx": "On 6 March 20X7, a factory fire cost Tingle $125,000 in repairs, initially reported as a receivable in draft accounts for the year to 30 April 20X7. In May 20X7, the insurer advised that only $12,500 would be reimbursed due to policy non-compliance."
-      },
-      {
-        "id": "ch20-q6-c",
-        "src": "CH20 Q6-C (0711)",
-        "en": "For the repair costs in Tingle's financial statements for the year to 30 April 20X7, only a receivable for $12,500 should be recognised.",
-        "cn": "对于 Tingle 截至 20X7 年 4 月 30 日止年度财务报表中的修复费用，只需确认 $12,500 的应收款。",
-        "ans": false,
-        "key": "未获赔付的 $112,500 必须计入损益费用",
-        "exp": "已发生的 $125,000 修复支出中，除确认 $12,500 应收赔款外，剩余 <b>$112,500 无法收回<\/b>，必须冲减应收款并确认为本期<b>维修费用<\/b>，不能只留应收款而不记费用。",
-        "ctx": "On 6 March 20X7, a factory fire cost Tingle $125,000 in repairs, initially reported as a receivable in draft accounts for the year to 30 April 20X7. In May 20X7, the insurer advised that only $12,500 would be reimbursed due to policy non-compliance."
-      },
-      {
-        "id": "ch20-q6-d",
-        "src": "CH20 Q6-D (0711)",
-        "en": "For the repair costs in Tingle's financial statements for the year to 30 April 20X7, both an expense of $112,500 and a receivable for $12,500 should be recognised.",
-        "cn": "对于 Tingle 截至 20X7 年 4 月 30 日止年度财务报表中的修复费用，$112,500 的费用与 $12,500 的应收款均应确认。",
-        "ans": true,
-        "key": "应收赔款调减至 $12,500，差额 $112,500 计费用",
-        "exp": "期后保险公司确认仅赔付 $12,500 属于<b>调整事项<\/b>：期末资产负债表仅保留确定可获赔的<b>应收款 $12,500<\/b>，不可获赔的 <b>$112,500<\/b> ($125,000 - $12,500) 调整计入本期维修费用。",
-        "ctx": "On 6 March 20X7, a factory fire cost Tingle $125,000 in repairs, initially reported as a receivable in draft accounts for the year to 30 April 20X7. In May 20X7, the insurer advised that only $12,500 would be reimbursed due to policy non-compliance."
-      },
-      {
         "id": "ch20-q7-b",
         "src": "CH20 Q7-B (1203)",
         "en": "A material amount outstanding in trade receivables written off just after the year end will be classified as a non-adjusting event.",
@@ -8667,15 +8277,6 @@
     "title": "CH21 合并报表导论",
     "label": "CH21",
     "items": [
-      {
-        "id": "ch21-q1-1",
-        "src": "CH21 Q1 (1702)",
-        "en": "Based on Nikki Co owning 75% of ordinary (equity) shares and 60% of preference shares of Lowri Co, the non-controlling interest percentage is 25% (calculated from ordinary shares only).",
-        "cn": "由于 Nikki 公司持有 Lowri 公司 75% 的普通股（股权）和 60% 的优先股，非控制性权益比例为 25%（仅按普通股计算）。",
-        "ans": true,
-        "key": "NCI 比例仅按普通股计算，优先股不计入",
-        "exp": "<b>正确<\/b>。非控制性权益（NCI）衡量的是外部少数股东对子公司<b>普通股（Ordinary / Equity shares）<\/b>的所有权份额，即 100% − 75% = 25%。<b>优先股<\/b>通常没有表决权且仅享固定股息，不代表对子公司净资产的剩余索取权，因此 60% 的优先股在计算 NCI 比例时完全不予考虑。"
-      },
       {
         "id": "ch21-q2-1",
         "src": "CH21 Q2-1 (1787)",
@@ -8834,46 +8435,6 @@
         "ctx": "Amish Co owns 60% of the ordinary (equity) share capital of Bramble Co, 80% of the ordinary shares of Cotton Co, and 40% of the ordinary shares of Dillweed Co. Dillweed Co owns 75% of the ordinary share capital of Foxglove Co."
       },
       {
-        "id": "ch21-q7-1",
-        "src": "CH21 Q7-1 (1743)",
-        "en": "Red Co's investments should be classified as: Blue Co as an associate, Yellow Co as an associate, and Green Co as a subsidiary.",
-        "cn": "Red 公司的投资应分类为：Blue 公司为联营企业，Yellow 公司为联营企业，Green 公司为子公司。",
-        "ans": false,
-        "key": "母公司直接加受控子公司合计控票 80%，Blue 是子公司",
-        "exp": "<b>错误<\/b>。Red 直接持有 Green 60%（600,000/1,000,000），控制 Green 为子公司；Yellow 为 30%（150,000/500,000），属于联营企业。但对 Blue 而言，Red 直接持股 40%（480,000/1,200,000），加上其受控子公司 Green 持有的 40%，Red 合计控制 <b>80% 的表决权<\/b>，因此 Blue 也是子公司，而非联营企业。",
-        "ctx": "At 31 December 20X3, Red Co holds 480,000 of 1,200,000 issued shares in Blue Co, 150,000 of 500,000 issued shares in Yellow Co, and 600,000 of 1,000,000 issued shares in Green Co. In addition, Green Co owns 40% of Blue Co."
-      },
-      {
-        "id": "ch21-q7-2",
-        "src": "CH21 Q7-2 (1743)",
-        "en": "Red Co's investments should be classified as: Blue Co as an associate, Yellow Co as a trade investment, and Green Co as a subsidiary.",
-        "cn": "Red 公司的投资应分类为：Blue 公司为联营企业，Yellow 公司为交易性投资，Green 公司为子公司。",
-        "ans": false,
-        "key": "Yellow 持股 30% 为联营企业，Blue 合计控票 80% 为子公司",
-        "exp": "<b>错误<\/b>。Yellow 持股比例为 150,000 / 500,000 = <b>30%<\/b>（介于 20%–50% 之间），属于联营企业而非交易性投资；且 Red 对 Blue 拥有 40% 直接股权与通过子公司 Green 控制的 40% 股权（合计 80% 投票权），因此 Blue 应归类为子公司。",
-        "ctx": "At 31 December 20X3, Red Co holds 480,000 of 1,200,000 issued shares in Blue Co, 150,000 of 500,000 issued shares in Yellow Co, and 600,000 of 1,000,000 issued shares in Green Co. In addition, Green Co owns 40% of Blue Co."
-      },
-      {
-        "id": "ch21-q7-3",
-        "src": "CH21 Q7-3 (1743)",
-        "en": "Red Co's investments should be classified as: Blue Co as a subsidiary, Yellow Co as an associate, and Green Co as a subsidiary.",
-        "cn": "Red 公司的投资应分类为：Blue 公司为子公司，Yellow 公司为联营企业，Green 公司为子公司。",
-        "ans": true,
-        "key": "判定控制权应把母公司与子公司持有的表决权直接相加",
-        "exp": "<b>正确<\/b>。Green 持股 600,000 / 1,000,000 = 60%，为<b>子公司<\/b>；Yellow 持股 150,000 / 500,000 = 30%，为<b>联营企业<\/b>；对于 Blue，Red 直接持股 40% 再加上其受控子公司 Green 持有的 40%，集团合计控制 <b>80% 的表决权<\/b>（大于 50%），故 Blue 同样为<b>子公司<\/b>。",
-        "ctx": "At 31 December 20X3, Red Co holds 480,000 of 1,200,000 issued shares in Blue Co, 150,000 of 500,000 issued shares in Yellow Co, and 600,000 of 1,000,000 issued shares in Green Co. In addition, Green Co owns 40% of Blue Co."
-      },
-      {
-        "id": "ch21-q7-4",
-        "src": "CH21 Q7-4 (1743)",
-        "en": "Red Co's investments should be classified as: Blue Co as a subsidiary, Yellow Co as a trade investment, and Green Co as an associate.",
-        "cn": "Red 公司的投资应分类为：Blue 公司为子公司，Yellow 公司为交易性投资，Green 公司为联营企业。",
-        "ans": false,
-        "key": "Green 持股 60% 是子公司，Yellow 持股 30% 是联营企业",
-        "exp": "<b>错误<\/b>。Red 持有 Green 600,000 / 1,000,000 = 60% 股权，是控制其成为子公司的核心前提；Yellow 持股 150,000 / 500,000 = 30%，高于 20% 门槛，属于联营企业而非交易性投资。",
-        "ctx": "At 31 December 20X3, Red Co holds 480,000 of 1,200,000 issued shares in Blue Co, 150,000 of 500,000 issued shares in Yellow Co, and 600,000 of 1,000,000 issued shares in Green Co. In addition, Green Co owns 40% of Blue Co."
-      },
-      {
         "id": "ch21-q8-1",
         "src": "CH21 Q8-1 (1761)",
         "en": "Only Violet Co is accounted for as a subsidiary in the consolidated accounts of Green Co Group.",
@@ -9005,46 +8566,6 @@
         "key": "派驻董事会代表席位是重大影响的首要定性迹象",
         "exp": "<b>正确<\/b>。能够任命代表进入被投资方董事会（但不占多数），使投资者直接拥有参与核心经营与财务政策讨论的渠道，这正是 IAS 28 认定<b>重大影响（联营企业）<\/b>的首要定性指标。",
         "ctx": "Priestley Co is considering making a minority investment in Amrish Co's ordinary (equity) shares because Amrish Co's current shareholders do not wish to lose control. Priestley Co's directors need to determine whether Amrish Co would be accounted for as an associate or a trade investment."
-      },
-      {
-        "id": "ch21-q12-1",
-        "src": "CH21 Q12-1 (1736)",
-        "en": "Orange Co would be regarded as an associate of Blueberry Co.",
-        "cn": "Orange 公司会被视为 Blueberry 公司的联营企业。",
-        "ans": true,
-        "key": "持股 20%–50% 之间推定具重大影响，归为联营企业",
-        "exp": "<b>正确<\/b>。Blueberry 持有 Orange 公司 25,000 / 60,000 ≈ <b>41.67%<\/b> 的股份，处于 20% 至 50% 的标准重大影响区间内，因此被视为联营企业（Associate）。",
-        "ctx": "Blueberry Co owns: 20,000 of 50,000 issued shares in Tomato Co (and appoints one director on Tomato Co's board); 15,000 of 85,000 issued shares in Banana Co; 25,000 of 60,000 issued shares in Orange Co; and 30,000 of 50,000 issued shares in Apple Co."
-      },
-      {
-        "id": "ch21-q12-2",
-        "src": "CH21 Q12-2 (1736)",
-        "en": "Apple Co would be regarded as an associate of Blueberry Co.",
-        "cn": "Apple 公司会被视为 Blueberry 公司的联营企业。",
-        "ans": false,
-        "key": "持股 60% 超过半数构成控制，是子公司而非联营企业",
-        "exp": "<b>错误<\/b>。Blueberry 持有 Apple 公司 30,000 / 50,000 = <b>60%<\/b> 的股份，持股比例超过 50% 构成控制权，因此 Apple 公司是 Blueberry 公司的<b>子公司（Subsidiary）<\/b>，而非联营企业。",
-        "ctx": "Blueberry Co owns: 20,000 of 50,000 issued shares in Tomato Co (and appoints one director on Tomato Co's board); 15,000 of 85,000 issued shares in Banana Co; 25,000 of 60,000 issued shares in Orange Co; and 30,000 of 50,000 issued shares in Apple Co."
-      },
-      {
-        "id": "ch21-q12-3",
-        "src": "CH21 Q12-3 (1736)",
-        "en": "Tomato Co would be regarded as an associate of Blueberry Co.",
-        "cn": "Tomato 公司会被视为 Blueberry 公司的联营企业。",
-        "ans": true,
-        "key": "持股 40% 且派驻一名董事属于典型的联营企业",
-        "exp": "<b>正确<\/b>。Blueberry 持有 Tomato 公司 20,000 / 50,000 = <b>40%<\/b> 的股份（位于 20%–50% 区间），且任命了一名董事参与决策，明确构成重大影响，因此 Tomato 公司是联营企业。",
-        "ctx": "Blueberry Co owns: 20,000 of 50,000 issued shares in Tomato Co (and appoints one director on Tomato Co's board); 15,000 of 85,000 issued shares in Banana Co; 25,000 of 60,000 issued shares in Orange Co; and 30,000 of 50,000 issued shares in Apple Co."
-      },
-      {
-        "id": "ch21-q12-4",
-        "src": "CH21 Q12-4 (1736)",
-        "en": "Banana Co would be regarded as an associate of Blueberry Co.",
-        "cn": "Banana 公司会被视为 Blueberry 公司的联营企业。",
-        "ans": false,
-        "key": "持股低于 20% 且无重大影响迹象属于简单/交易性投资",
-        "exp": "<b>错误<\/b>。Blueberry 持有 Banana 公司 15,000 / 85,000 ≈ <b>17.65%<\/b> 的股份，低于 20% 的重大影响门槛且没有其他参与政策的证据，应归类为<b>交易性/简单投资（Trade investment）<\/b>，而非联营企业。",
-        "ctx": "Blueberry Co owns: 20,000 of 50,000 issued shares in Tomato Co (and appoints one director on Tomato Co's board); 15,000 of 85,000 issued shares in Banana Co; 25,000 of 60,000 issued shares in Orange Co; and 30,000 of 50,000 issued shares in Apple Co."
       },
       {
         "id": "ch21-q13-1",
@@ -9367,26 +8888,6 @@
         "exp": "<b>错误<\/b>。根据 IFRS 3，子公司各项可辨认有形非流动资产在合并财务状况表中必须按<b>收购日公允价值<\/b>（扣除收购后新增折旧）列示，而不能直接沿用子公司个别账面上的历史账面价值。"
       },
       {
-        "id": "ch22-q9-1",
-        "src": "CH22 Q9-1 (1730)",
-        "en": "The carrying amount of Metal Co's land and buildings should be increased by $160,000 to reflect its fair value in the consolidated statement of financial position.",
-        "cn": "在合并财务状况表中，Metal 公司土地与建筑物的账面价值应上调 $160,000 以反映其公允价值。",
-        "ans": true,
-        "key": "合并 SFP 中须通过公允价值调整将资产调增至公允价值",
-        "exp": "<b>正确<\/b>。合并报表要求将子公司可辨认资产按收购日公允价值列报。Metal 公司土地与建筑物的公允价值高出账面价值 $160,000，因此在编制合并财务状况表时必须作出 $160,000 的公允价值调增。",
-        "ctx": "When Gilt Co purchased 60% of the ordinary (equity) share capital of Metal Co, Metal Co's land and buildings had a fair value $160,000 higher than the carrying amount in its statement of financial position."
-      },
-      {
-        "id": "ch22-q9-2",
-        "src": "CH22 Q9-2 (1730)",
-        "en": "Goodwill on the acquisition of Metal Co will not be affected by the $160,000 increase in the fair value of its land and buildings.",
-        "cn": "收购 Metal 公司产生的商誉不会受到其土地与建筑物公允价值增加 $160,000 的影响。",
-        "ans": false,
-        "key": "净资产公允价值增加会等额减少收购日商誉",
-        "exp": "<b>错误<\/b>。收购日净资产公允价值是商誉公式中的减项。Metal 公司土地与建筑物评估增值 $160,000 会使收购日可辨认净资产公允价值增加 $160,000，从而使计算出的商誉相应<b>减少 $160,000<\/b>。",
-        "ctx": "When Gilt Co purchased 60% of the ordinary (equity) share capital of Metal Co, Metal Co's land and buildings had a fair value $160,000 higher than the carrying amount in its statement of financial position."
-      },
-      {
         "id": "ch22-q10-1",
         "src": "CH22 Q10-1 (1768)",
         "en": "The fair-value adjustment on a subsidiary's non-current assets is only used when calculating goodwill and does not affect the value of non-current assets in the consolidated statement of financial position.",
@@ -9610,46 +9111,6 @@
         "ans": true,
         "key": "重估盈余属于资本公积/储备类所有者权益项目",
         "exp": "<b>正确<\/b>。非流动资产重估增值形成的<b>重估盈余（Revaluation surplus）<\/b>属于其他储备，当然列示在合并财务状况表的所有者权益部分中。"
-      },
-      {
-        "id": "ch22-q43-1",
-        "src": "CH22 Q43-1 (1772)",
-        "en": "The non-controlling interest in Stockbridge Co at 31 December 20X1 is calculated as: Fair value of NCI on acquisition + (35% × 20X1 profits).",
-        "cn": "20X1 年 12 月 31 日 Stockbridge 公司的非控制性权益计算公式为：收购日非控制性权益的公允价值 ＋（35% × 20X1 年全年利润）。",
-        "ans": false,
-        "key": "年中收购须按时间比例折算收购后利润，不能直接乘全年利润",
-        "exp": "<b>错误<\/b>。Petersfield 于 20X1 年 7 月 1 日才收购 Stockbridge，上半年（1–6 月）利润属于收购前利润，已包含在收购日 NCI 的公允价值中。因此只能加上<b>收购后 6 个月（占全年 50%）<\/b>利润的 35%，不能直接乘以全年利润。",
-        "ctx": "Petersfield Co acquired 65% of the share capital of Stockbridge Co on 1 July 20X1 and makes up its financial statements to 31 December. Stockbridge Co earned a profit of $180,000 evenly throughout 20X1."
-      },
-      {
-        "id": "ch22-q43-2",
-        "src": "CH22 Q43-2 (1772)",
-        "en": "The non-controlling interest in Stockbridge Co at 31 December 20X1 is calculated as: Fair value of NCI on acquisition + (35% × 50% × 20X1 profits).",
-        "cn": "20X1 年 12 月 31 日 Stockbridge 公司的非控制性权益计算公式为：收购日非控制性权益的公允价值 ＋（35% × 50% × 20X1 年利润）。",
-        "ans": true,
-        "key": "年中收购期末 NCI = 收购日 FV + NCI% × 收购后月数/12 × 当年利润",
-        "exp": "<b>正确<\/b>。母公司持股 65%，故 NCI 比例为 35%；7 月 1 日至 12 月 31 日共 6 个月，由于全年均匀盈利，收购后利润占 20X1 年利润的 6/12 = <b>50%<\/b>。因此期末 NCI = 收购日 NCI 公允价值 + (35% × 50% × 20X1 年利润)。",
-        "ctx": "Petersfield Co acquired 65% of the share capital of Stockbridge Co on 1 July 20X1 and makes up its financial statements to 31 December. Stockbridge Co earned a profit of $180,000 evenly throughout 20X1."
-      },
-      {
-        "id": "ch22-q43-3",
-        "src": "CH22 Q43-3 (1772)",
-        "en": "The non-controlling interest in Stockbridge Co at 31 December 20X1 is calculated as 35% of Stockbridge Co's net assets as at 31 December 20X1.",
-        "cn": "20X1 年 12 月 31 日 Stockbridge 公司的非控制性权益直接按 20X1 年 12 月 31 日净资产的 35% 计算。",
-        "ans": false,
-        "key": "公允价值法下期末 NCI 含 NCI 应占商誉，非仅期末净资产的 35%",
-        "exp": "<b>错误<\/b>。在 ACCA FA 采用的<b>公允价值法（Full goodwill / Fair value method）<\/b>下，收购日 NCI 的公允价值通常高于其所占收购日可辨认净资产的 35%（差额即归属于 NCI 的商誉），因此期末 NCI 应按“收购日 NCI 公允价值 + 35% × 收购后利润”滚存计算，而非简单取期末净资产的 35%。",
-        "ctx": "Petersfield Co acquired 65% of the share capital of Stockbridge Co on 1 July 20X1 and makes up its financial statements to 31 December. Stockbridge Co earned a profit of $180,000 evenly throughout 20X1."
-      },
-      {
-        "id": "ch22-q43-4",
-        "src": "CH22 Q43-4 (1772)",
-        "en": "The non-controlling interest in Stockbridge Co at 31 December 20X1 is calculated as: Fair value of NCI on acquisition + (35% × total retained earnings).",
-        "cn": "20X1 年 12 月 31 日 Stockbridge 公司的非控制性权益计算公式为：收购日非控制性权益的公允价值 ＋（35% × 全部留存收益）。",
-        "ans": false,
-        "key": "只能加计收购后留存收益增量，不能加全部留存收益",
-        "exp": "<b>错误<\/b>。若在收购日 NCI 公允价值的基础上再乘以子公司全部留存收益（含收购前累积的留存收益），会把收购前的净资产份额重复计算两次，必须只取<b>收购后（Post-acquisition）<\/b>利润或留存收益增加额。",
-        "ctx": "Petersfield Co acquired 65% of the share capital of Stockbridge Co on 1 July 20X1 and makes up its financial statements to 31 December. Stockbridge Co earned a profit of $180,000 evenly throughout 20X1."
       },
       {
         "id": "ch22-q53-1",
@@ -10066,46 +9527,6 @@
         "exp": "<b>错误。<\/b>因为 <b>ROCE ＝ 营业利润率 × 资产周转率<\/b>，所以应当用 <b>ROCE ÷ 营业利润率<\/b> 来求资产周转率；若反过来除，得到的是资产周转率的倒数。"
       },
       {
-        "id": "ch23-q12-a",
-        "src": "CH23 Q12-A (1827)",
-        "en": "Grippa's return on capital employed (ROCE) cannot be calculated from the operating profit margin and asset turnover figures alone.",
-        "cn": "仅凭营业利润率和资产周转率数据，无法计算出 Grippa 的已动用资本回报率（ROCE）。",
-        "ans": false,
-        "key": "已知营业利润率与资产周转率即可直接相乘求 ROCE",
-        "exp": "<b>错误。<\/b>虽然题干没有给出利润和资本的绝对金额，但利用关系式 <b>ROCE ＝ 营业利润率 × 资产周转率<\/b>，即可直接算出 ROCE，无需额外数据。",
-        "ctx": "In the last financial year, Grippa's operating profit margin was 14.7% and its asset turnover was 2.3 times."
-      },
-      {
-        "id": "ch23-q12-b",
-        "src": "CH23 Q12-B (1827)",
-        "en": "Grippa's return on capital employed (ROCE) for the financial year was 17%.",
-        "cn": "Grippa 该财年的已动用资本回报率（ROCE）为 17%。",
-        "ans": false,
-        "key": "ROCE 为营业利润率与资产周转率之积，切勿误用加法",
-        "exp": "<b>错误。<\/b>17% 是将 14.7% 与 2.3 错误相加的结果。两者应为<b>相乘<\/b>关系：<b>14.7% × 2.3 ＝ 33.81%<\/b>。",
-        "ctx": "In the last financial year, Grippa's operating profit margin was 14.7% and its asset turnover was 2.3 times."
-      },
-      {
-        "id": "ch23-q12-c",
-        "src": "CH23 Q12-C (1827)",
-        "en": "Grippa's return on capital employed (ROCE) for the financial year was 33.81%.",
-        "cn": "Grippa 该财年的已动用资本回报率（ROCE）为 33.81%。",
-        "ans": true,
-        "key": "ROCE ＝ 营业利润率 × 资产周转率 ＝ 14.7% × 2.3",
-        "exp": "<b>正确。<\/b>根据杜邦恒等式 <b>ROCE ＝ 营业利润率 × 资产周转率<\/b>，代入已知数可得：<b>14.7% × 2.3 ＝ 33.81%<\/b>。",
-        "ctx": "In the last financial year, Grippa's operating profit margin was 14.7% and its asset turnover was 2.3 times."
-      },
-      {
-        "id": "ch23-q12-d",
-        "src": "CH23 Q12-D (1827)",
-        "en": "Grippa's return on capital employed (ROCE) for the financial year was 6.39%.",
-        "cn": "Grippa 该财年的已动用资本回报率（ROCE）为 6.39%。",
-        "ans": false,
-        "key": "计算 ROCE 须用乘法，误用除法会得出 6.39%",
-        "exp": "<b>错误。<\/b>6.39% 是将 14.7% 错误除以 2.3 的结果。正确算式应为 <b>ROCE ＝ 14.7% × 2.3 ＝ 33.81%<\/b>。",
-        "ctx": "In the last financial year, Grippa's operating profit margin was 14.7% and its asset turnover was 2.3 times."
-      },
-      {
         "id": "ch23-q14-a",
         "src": "CH23 Q14-A (1810)",
         "en": "Sunpreet's competitor might sell his goods for less than Sunpreet.",
@@ -10240,86 +9661,6 @@
         "exp": "<b>正确。<\/b>利息保障倍数 ＝ <b>息税前利润（PBIT）÷ 利息费用<\/b>。若该比率小于 1，意味着企业当期产生的全部经营利润尚不足以抵付应付利息总额，无法仅靠当期利润完成付息。"
       },
       {
-        "id": "ch23-q18-a",
-        "src": "CH23 Q18-A (1826)",
-        "en": "Murky Co's interest cover is higher than Light Co's interest cover.",
-        "cn": "Murky 公司的利息保障倍数高于 Light 公司。",
-        "ans": false,
-        "key": "相同权益与利率下，高杠杆意味着更多负债与更高利息",
-        "exp": "<b>错误。<\/b>两家公司权益同为 $1,500,000、借款利率同为 5%、PBIT 同为 $100,000。Murky 的杠杆率（35%）高于 Light（25%），因此 Murky 负债更多、利息费用更高，其利息保障倍数（PBIT ÷ 利息费用）必然<b>低于<\/b> Light 公司。",
-        "ctx": "Light Co and Murky Co both have equity of $1,500,000, profit before financing and income taxes (PBIT) of $100,000, and borrow at an interest rate of 5% with no new loans during the year. Light Co's gearing ratio is 25%, whereas Murky Co's gearing ratio is 35%."
-      },
-      {
-        "id": "ch23-q18-b",
-        "src": "CH23 Q18-B (1826)",
-        "en": "Light Co's interest cover is higher than Murky Co's interest cover.",
-        "cn": "Light 公司的利息保障倍数高于 Murky 公司。",
-        "ans": true,
-        "key": "同 PBIT 下，低杠杆公司利息支出更少、保障倍数更高",
-        "exp": "<b>正确。<\/b>在权益（$1,500,000）和借款利率（5%）均相同的情况下，Light 公司财务杠杆较低（25% 对比 35%），说明其债务总额和年利息费用更少；而在分子 PBIT（$100,000）相同时，分母利息更小的 Light 公司利息保障倍数必然<b>更高<\/b>。",
-        "ctx": "Light Co and Murky Co both have equity of $1,500,000, profit before financing and income taxes (PBIT) of $100,000, and borrow at an interest rate of 5% with no new loans during the year. Light Co's gearing ratio is 25%, whereas Murky Co's gearing ratio is 35%."
-      },
-      {
-        "id": "ch23-q18-c",
-        "src": "CH23 Q18-C (1826)",
-        "en": "Light Co and Murky Co have the same interest cover.",
-        "cn": "Light 公司和 Murky 公司的利息保障倍数相同。",
-        "ans": false,
-        "key": "财务杠杆不同导致债务利息不同，保障倍数不可能相等",
-        "exp": "<b>错误。<\/b>两家公司的财务杠杆分别为 25% 和 35%，意味着在相同权益和利率下两者的负债额及利息支出并不相等，因此即使 PBIT 同为 $100,000，两者的利息保障倍数也必然不同。",
-        "ctx": "Light Co and Murky Co both have equity of $1,500,000, profit before financing and income taxes (PBIT) of $100,000, and borrow at an interest rate of 5% with no new loans during the year. Light Co's gearing ratio is 25%, whereas Murky Co's gearing ratio is 35%."
-      },
-      {
-        "id": "ch23-q18-d",
-        "src": "CH23 Q18-D (1826)",
-        "en": "It is not possible to draw any conclusions regarding the relative interest cover of Light Co and Murky Co from the information provided.",
-        "cn": "根据所给信息无法对 Light 公司和 Murky 公司的相对利息保障倍数得出任何结论。",
-        "ans": false,
-        "key": "权益、PBIT、利率与杠杆率已足以精确比较保障倍数高低",
-        "exp": "<b>错误。<\/b>题干已给出了相同的权益规模、相同的借款利率、相同的 PBIT 以及两家公司不同的财务杠杆率，完全可以推导出 Light 公司债务及利息更低，从而确定其利息保障倍数高于 Murky 公司。",
-        "ctx": "Light Co and Murky Co both have equity of $1,500,000, profit before financing and income taxes (PBIT) of $100,000, and borrow at an interest rate of 5% with no new loans during the year. Light Co's gearing ratio is 25%, whereas Murky Co's gearing ratio is 35%."
-      },
-      {
-        "id": "ch23-q19-a",
-        "src": "CH23 Q19-A (1814)",
-        "en": "DD Co's gearing has decreased and its interest cover has increased, which would give confidence to lenders that their debt will be repaid.",
-        "cn": "DD 公司的财务杠杆下降且利息保障倍数上升，这会让贷款人对其债务将获偿还更有信心。",
-        "ans": true,
-        "key": "杠杆降低加保障倍数上升，显著增强债权人收款信心",
-        "exp": "<b>正确。<\/b>按债务占总资本比计算，财务杠杆从 20X3 年的 <b>46.15%<\/b>（1,200k÷2,600k）降至 20X4 年的 <b>38.46%<\/b>（1,000k÷2,600k）；利息保障倍数从 <b>3.70 倍<\/b>（200k÷54k）升至 <b>5.43 倍<\/b>（250k÷46k）。债务压力减轻且付息安全垫加厚，显著增强了贷款人的信心。",
-        "ctx": "DD Co's financial information (June 20X3 vs June 20X4): Long-term debt $1,200,000 -> $1,000,000; Equity $1,400,000 -> $1,600,000; Profit before financing and income taxes $200,000 -> $250,000; Interest expenses $54,000 -> $46,000."
-      },
-      {
-        "id": "ch23-q19-b",
-        "src": "CH23 Q19-B (1814)",
-        "en": "DD Co's gearing has decreased and its interest cover has decreased, which would give investors concern that their dividends will be lower.",
-        "cn": "DD 公司的财务杠杆下降且利息保障倍数下降，这会让投资者担心其股利将减少。",
-        "ans": false,
-        "key": "PBIT 上升且利息费用下降，利息保障倍数实际大幅提升",
-        "exp": "<b>错误。<\/b>DD 公司的利息保障倍数由 20X3 年的 <b>3.70 倍<\/b>（$200,000 ÷ $54,000）提高到 20X4 年的 <b>5.43 倍<\/b>（$250,000 ÷ $46,000），是上升而非下降；而且盈利增长加上利息减少实际上有利于派发股利。",
-        "ctx": "DD Co's financial information (June 20X3 vs June 20X4): Long-term debt $1,200,000 -> $1,000,000; Equity $1,400,000 -> $1,600,000; Profit before financing and income taxes $200,000 -> $250,000; Interest expenses $54,000 -> $46,000."
-      },
-      {
-        "id": "ch23-q19-c",
-        "src": "CH23 Q19-C (1814)",
-        "en": "DD Co's gearing has increased and its interest cover has increased, which would provide management with evidence that the extra borrowing is manageable.",
-        "cn": "DD 公司的财务杠杆上升且利息保障倍数上升，这能为管理层提供额外借款可控的证据。",
-        "ans": false,
-        "key": "长期债务减少同时权益增加，财务杠杆呈下降趋势",
-        "exp": "<b>错误。<\/b>DD 公司的长期债务从 $1,200,000 降至 $1,000,000（并无额外借款），同时权益从 $1,400,000 增至 $1,600,000，财务杠杆实际显著<b>下降<\/b>（46.15% 降至 38.46%），而非上升。",
-        "ctx": "DD Co's financial information (June 20X3 vs June 20X4): Long-term debt $1,200,000 -> $1,000,000; Equity $1,400,000 -> $1,600,000; Profit before financing and income taxes $200,000 -> $250,000; Interest expenses $54,000 -> $46,000."
-      },
-      {
-        "id": "ch23-q19-d",
-        "src": "CH23 Q19-D (1814)",
-        "en": "DD Co's gearing has increased and its interest cover has decreased, which will dissuade potential investors from buying shares.",
-        "cn": "DD 公司的财务杠杆上升且利息保障倍数下降，这会阻止潜在投资者购买股份。",
-        "ans": false,
-        "key": "杠杆下降且保障倍数上升，两项偿债指标均全面好转",
-        "exp": "<b>错误。<\/b>DD 公司的财务杠杆从 46.15% <b>下降<\/b>至 38.46%，利息保障倍数从 3.70 倍<b>上升<\/b>至 5.43 倍，两项偿债风险指标均明显向好，与陈述描述的方向完全相反。",
-        "ctx": "DD Co's financial information (June 20X3 vs June 20X4): Long-term debt $1,200,000 -> $1,000,000; Equity $1,400,000 -> $1,600,000; Profit before financing and income taxes $200,000 -> $250,000; Interest expenses $54,000 -> $46,000."
-      },
-      {
         "id": "ch23-q20-1",
         "src": "CH23 Q20-1 (1813)",
         "en": "If gearing increases and profits decrease, then interest cover will increase.",
@@ -10374,46 +9715,6 @@
         "exp": "<b>正确。<\/b>争取到供应商商业折扣（trade discounts）意味着以更低价格购入同等存货，直接减少了需要支付的现金或挂账的应付账款（流动负债），并提升利润与营运留存资金，从而有效改善流动比率。"
       },
       {
-        "id": "ch23-q22-a",
-        "src": "CH23 Q22-A (1808)",
-        "en": "Chas's current ratio this year is 0.9, indicating that he may have more difficulty paying his debts as they fall due.",
-        "cn": "Chas 今年的流动比率为 0.9，这表明他在债务到期时可能更难按期偿还。",
-        "ans": true,
-        "key": "流动比率 ＝ 流动资产 ÷ 流动负债，低于 1 提示短期偿付风险",
-        "exp": "<b>正确。<\/b>今年流动资产 ＝ 存货 $3,200 ＋ 应收账款 $6,700 ＝ <b>$9,900<\/b>；流动负债 ＝ 银行透支 $2,500 ＋ 应付账款 $7,100 ＋ 其他流动负债 $1,400 ＝ <b>$11,000<\/b>。流动比率 ＝ $9,900 ÷ $11,000 ＝ <b>0.90<\/b>（远低于去年的 2.2），且低于 1.0 说明流动资产已不足覆盖短期负债，到期偿债可能面临困难。",
-        "ctx": "Chas, a sole trader, had a current ratio of 2.2 last year. This year, his business has Inventory of $3,200, Trade receivables of $6,700, Bank overdraft of $2,500, Trade payables of $7,100, and Other current liabilities of $1,400."
-      },
-      {
-        "id": "ch23-q22-b",
-        "src": "CH23 Q22-B (1808)",
-        "en": "Chas's current ratio this year is 1.03, indicating that he has just enough assets to cover his liabilities and should not worry.",
-        "cn": "Chas 今年的流动比率为 1.03，这表明他的资产刚好足以覆盖负债，因此不必担心。",
-        "ans": false,
-        "key": "须把全部短期负债纳入分母；1.03 系遗漏流动负债项误算",
-        "exp": "<b>错误。<\/b>流动资产 $9,900 除以全部流动负债 $11,000 应为 <b>0.90<\/b>，而非 1.03（1.03 是分母漏算部分负债的误算结果）；且流动比率从 2.2 剧降至 0.90，短期偿债压力很大，绝非“不必担心”。",
-        "ctx": "Chas, a sole trader, had a current ratio of 2.2 last year. This year, his business has Inventory of $3,200, Trade receivables of $6,700, Bank overdraft of $2,500, Trade payables of $7,100, and Other current liabilities of $1,400."
-      },
-      {
-        "id": "ch23-q22-c",
-        "src": "CH23 Q22-C (1808)",
-        "en": "Chas's current ratio this year is 0.87, indicating that he has insufficient assets to pay his liabilities and going concern is in doubt.",
-        "cn": "Chas 今年的流动比率为 0.87，这表明他的资产不足以偿还负债，持续经营存在疑问。",
-        "ans": false,
-        "key": "精确计算为 $9,900 ÷ $11,000 ＝ 0.90，非 0.87",
-        "exp": "<b>错误。<\/b>精确计算流动比率为（$3,200 ＋ $6,700）÷（$2,500 ＋ $7,100 ＋ $1,400）＝ $9,900 ÷ $11,000 ＝ <b>0.90<\/b>，并非 0.87；此外仅凭单期流动比率低于 1 亦不足以直接断定持续经营（going concern）必然存在疑虑。",
-        "ctx": "Chas, a sole trader, had a current ratio of 2.2 last year. This year, his business has Inventory of $3,200, Trade receivables of $6,700, Bank overdraft of $2,500, Trade payables of $7,100, and Other current liabilities of $1,400."
-      },
-      {
-        "id": "ch23-q22-d",
-        "src": "CH23 Q22-D (1808)",
-        "en": "Chas's current ratio this year is 1.03, indicating that he will be reliant on inventory sales and collecting trade receivables to pay his debts.",
-        "cn": "Chas 今年的流动比率为 1.03，这表明他将依赖存货销售和应收账款回收才能偿还债务。",
-        "ans": false,
-        "key": "银行透支、应付账款与其他流动负债均须计入分母",
-        "exp": "<b>错误。<\/b>把所有流动负债（银行透支 $2,500 ＋ 应付账款 $7,100 ＋ 其他流动负债 $1,400 ＝ $11,000）完整计入分母后，流动比率为 $9,900 ÷ $11,000 ＝ <b>0.90<\/b>，而非 1.03。",
-        "ctx": "Chas, a sole trader, had a current ratio of 2.2 last year. This year, his business has Inventory of $3,200, Trade receivables of $6,700, Bank overdraft of $2,500, Trade payables of $7,100, and Other current liabilities of $1,400."
-      },
-      {
         "id": "ch23-q25-a",
         "src": "CH23 Q25-A (1825)",
         "en": "Compared with last year, the company's current ratio has increased and its gearing has decreased.",
@@ -10452,46 +9753,6 @@
         "key": "期末存货属于流动资产，其价值减少会拉低流动比率",
         "exp": "<b>错误。<\/b>举借长期借款确实推高了财务杠杆，但期末存货是流动资产核心组成部分，其价值减少会直接拉低流动比率分子，导致流动比率<b>下降<\/b>而非上升。",
         "ctx": "During the past year, a company raised a long-term loan to finance the purchase of non-current assets and reduced the value of its closing inventory."
-      },
-      {
-        "id": "ch23-q26-a",
-        "src": "CH23 Q26-A (1828)",
-        "en": "Holdsteady Co's cash position is improving partly due to paying suppliers later in 20X7.",
-        "cn": "Holdsteady 公司的现金状况正在改善，部分原因是其在 20X7 年更晚向供应商付款。",
-        "ans": false,
-        "key": "账面从结余现金转为银行透支，现金状况明显恶化",
-        "exp": "<b>错误。<\/b>20X6 年公司还持有 <b>$6,000<\/b> 正向现金，而到 20X7 年现金归零并出现 <b>$4,200<\/b> 银行透支，现金净变动为 <b>-$10,200<\/b>，现金状况明显<b>恶化<\/b>而非改善。",
-        "ctx": "Holdsteady Co financial statement extracts (20X6 -> 20X7): Inventory $10,700 -> $13,600; Trade receivables $7,100 -> $11,200; Cash $6,000 -> nil; Bank overdraft nil -> $4,200; Trade payables $12,800 -> $16,400."
-      },
-      {
-        "id": "ch23-q26-b",
-        "src": "CH23 Q26-B (1828)",
-        "en": "Holdsteady Co may be experiencing rapid growth which is causing it to run out of working capital.",
-        "cn": "Holdsteady 公司可能正经历快速增长，导致其营运资本枯竭。",
-        "ans": true,
-        "key": "存货、应收与应付同步激增且现金转为透支，属典型过度交易征兆",
-        "exp": "<b>正确。<\/b>20X7 年存货（+27%）、应收账款（+58%）与应付账款（+28%）全面大幅攀升，同时原有 $6,000 现金耗尽并形成 $4,200 银行透支，这是典型的<b>过度交易（Overtrading）<\/b>特征——业务高速扩张占用了大量营运资本并引发流动性吃紧。",
-        "ctx": "Holdsteady Co financial statement extracts (20X6 -> 20X7): Inventory $10,700 -> $13,600; Trade receivables $7,100 -> $11,200; Cash $6,000 -> nil; Bank overdraft nil -> $4,200; Trade payables $12,800 -> $16,400."
-      },
-      {
-        "id": "ch23-q26-c",
-        "src": "CH23 Q26-C (1828)",
-        "en": "The liquidity of Holdsteady Co has shown improvement in 20X7.",
-        "cn": "Holdsteady 公司 20X7 年的流动性有所改善。",
-        "ans": false,
-        "key": "流动比率与速动比率双双大幅滑落，流动性显著恶化",
-        "exp": "<b>错误。<\/b>流动比率从 20X6 年的 <b>1.86<\/b>（$23,800 ÷ $12,800）跌至 20X7 年的 <b>1.20<\/b>（$24,800 ÷ $20,600）；速动比率更从 <b>1.02<\/b>（$13,100 ÷ $12,800）跌至 <b>0.54<\/b>（$11,200 ÷ $20,600），说明流动性明显恶化。",
-        "ctx": "Holdsteady Co financial statement extracts (20X6 -> 20X7): Inventory $10,700 -> $13,600; Trade receivables $7,100 -> $11,200; Cash $6,000 -> nil; Bank overdraft nil -> $4,200; Trade payables $12,800 -> $16,400."
-      },
-      {
-        "id": "ch23-q26-d",
-        "src": "CH23 Q26-D (1828)",
-        "en": "Holdsteady Co had a net cash outflow of $10,200 in 20X7.",
-        "cn": "Holdsteady 公司 20X7 年的净现金流出为 $10,200。",
-        "ans": true,
-        "key": "净现金变动 ＝ 期末净现金(-$4,200) － 期初净现金(+$6,000)",
-        "exp": "<b>正确。<\/b>20X6 年末净现金为 <b>+$6,000<\/b>，20X7 年末现金为 0 且存在银行透支 <b>-$4,200<\/b>。年度净现金变动 ＝ -$4,200 － $6,000 ＝ <b>-$10,200<\/b>，即 20X7 年净现金流出 $10,200。",
-        "ctx": "Holdsteady Co financial statement extracts (20X6 -> 20X7): Inventory $10,700 -> $13,600; Trade receivables $7,100 -> $11,200; Cash $6,000 -> nil; Bank overdraft nil -> $4,200; Trade payables $12,800 -> $16,400."
       },
       {
         "id": "ch23-q27-1",
@@ -10684,46 +9945,6 @@
         "key": "营运资本周期是现金被业务锁定的天数，非银行存款停留天数",
         "exp": "<b>错误。<\/b>营运资本周期衡量的是<b>从向供应商付款到从客户处收回现金<\/b>之间现金被存货和应收账款占用的间隔天数（cash gap），绝不是指现金存放在银行账户里的天数。",
         "ctx": "Red Co had a working capital cycle of 41 days in 20X4 compared with 65 days in 20X3."
-      },
-      {
-        "id": "ch23-q36-a",
-        "src": "CH23 Q36-A (1816)",
-        "en": "Debt collection in Tom's business is bringing in cash faster.",
-        "cn": "Tom 企业的应收账款催收带来现金的速度正在加快。",
-        "ans": false,
-        "key": "应收账款收款期从 40 天增至 55 天，表明回款变慢",
-        "exp": "<b>错误。<\/b>应收账款收款期从 20X7 年 6 月的 <b>40 天<\/b>上升至 9 月的 <b>55 天<\/b>，说明客户平均多拖延了 15 天才付款，回款速度明显<b>变慢<\/b>而非加快。",
-        "ctx": "Tom's operating cycle ratios (June 20X7 -> September 20X7): Inventory holding period 75 days -> 60 days; Receivables collection period 40 days -> 55 days; Payables payment period 30 days -> 40 days."
-      },
-      {
-        "id": "ch23-q36-b",
-        "src": "CH23 Q36-B (1816)",
-        "en": "Tom's inventory holding period has shortened due to keeping lower levels of inventory.",
-        "cn": "Tom 的存货持有期缩短，是因为保持了较低的存货水平。",
-        "ans": true,
-        "key": "压低库存水平会加快存货周转、缩短存货持有天数",
-        "exp": "<b>正确。<\/b>存货持有期从 6 月的 <b>75 天<\/b>下降至 9 月的 <b>60 天<\/b>，缩短了 15 天。保持更精简、更低的存货水平正是存货持有期缩短的典型合理解释。",
-        "ctx": "Tom's operating cycle ratios (June 20X7 -> September 20X7): Inventory holding period 75 days -> 60 days; Receivables collection period 40 days -> 55 days; Payables payment period 30 days -> 40 days."
-      },
-      {
-        "id": "ch23-q36-c",
-        "src": "CH23 Q36-C (1816)",
-        "en": "Suppliers are being used for longer credit periods in Tom's business.",
-        "cn": "Tom 的企业使用供应商信用期的时间更长了。",
-        "ans": true,
-        "key": "应付账款付款期从 30 天延至 40 天，说明利用商业信用更充分",
-        "exp": "<b>正确。<\/b>应付账款付款期从 6 月的 <b>30 天<\/b>延长至 9 月的 <b>40 天<\/b>，表明企业向供应商付款的时间推迟了 10 天，使用了更长的供应商无息信用期。",
-        "ctx": "Tom's operating cycle ratios (June 20X7 -> September 20X7): Inventory holding period 75 days -> 60 days; Receivables collection period 40 days -> 55 days; Payables payment period 30 days -> 40 days."
-      },
-      {
-        "id": "ch23-q36-d",
-        "src": "CH23 Q36-D (1816)",
-        "en": "Tom's working capital cycle has weakened between June 20X7 and September 20X7.",
-        "cn": "20X7 年 6 月至 9 月期间，Tom 的营运资本周期有所恶化。",
-        "ans": false,
-        "key": "营运资本周期由 85 天缩短至 75 天，效率实为改善",
-        "exp": "<b>错误。<\/b>营运资本周期 ＝ 存货持有期 ＋ 应收收款期 － 应付付款期。6 月周期 ＝ 75 ＋ 40 － 30 ＝ <b>85 天<\/b>；9 月周期 ＝ 60 ＋ 55 － 40 ＝ <b>75 天<\/b>。周期缩短了 10 天，说明营运资本管理得到<b>改善<\/b>而非恶化。",
-        "ctx": "Tom's operating cycle ratios (June 20X7 -> September 20X7): Inventory holding period 75 days -> 60 days; Receivables collection period 40 days -> 55 days; Payables payment period 30 days -> 40 days."
       },
       {
         "id": "ch23-q38-a",
